@@ -50,6 +50,17 @@ Validation and test preprocessing:
 - Convert to tensor
 - ImageNet normalization
 
+## Pretrained Checkpoints
+
+The best fine-tuned model checkpoints are available through the GitHub release.
+
+| Model | Download |
+|---|---|
+| DenseNet201 | [Download `densenet201_best.pth`](https://github.com/MahyaMoeini/CIFAR-10-CNN-vs-Vision-Transformer-Transfer-Learning/releases/download/v1.0.0/densenet201_best.pth) |
+| DeiT Base Distilled | [Download `deit_best.pth`](https://github.com/MahyaMoeini/CIFAR-10-CNN-vs-Vision-Transformer-Transfer-Learning/releases/download/v1.0.0/deit_best.pth) |
+
+These checkpoints contain the best models selected according to validation accuracy.
+
 ## Fine-Tuning Strategy
 
 ### DenseNet201
